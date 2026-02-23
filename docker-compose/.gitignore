@@ -1,0 +1,44 @@
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Docker volumes
+db-data/
+
+# Logs
+logs/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary files
+tmp/
+temp/
+draft/
+
+# Build artifacts
+dist/
+build/
+
+# Python cache (if running locally without Docker)
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Coverage reports
+htmlcov/
+.coverage
+*.coverage
+
+# Test artifacts
+.pytest_cache/
